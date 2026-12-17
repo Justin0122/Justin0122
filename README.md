@@ -47,5 +47,5 @@ I'm Justin Jongstra, a passionate web developer from the Netherlands.
 ![HTML](https://img.shields.io/badge/HTML-.01%25-blue)
 ![Vue](https://img.shields.io/badge/Vue-4.43%25-blue)
 
-Last update: Wed Dec 16 00:24:26 UTC 2026
+Last update: Thu Dec 17 00:20:37 UTC 2026
 
